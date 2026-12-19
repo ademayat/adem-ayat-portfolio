@@ -106,6 +106,60 @@
   mask-image: none;
 }
 
+.lets {
+  left: 46%;
+}
+
+.scroll-wipe {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scroll-wipe::before {
+  content: "";
+  position: absolute;
+  top: -30vh;
+  left: -45vw;
+  width: min(38vw, 520px);
+  min-width: 180px;
+  height: 160vh;
+  background: rgba(255, 31, 31, .24);
+  border-right: 4px solid var(--red);
+  box-shadow: 12px 0 34px rgba(255, 31, 31, .2);
+  transform: skewX(-23deg);
+  opacity: 0;
+}
+
+.scroll-wipe.is-active::before {
+  animation: section-wipe 1s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes section-wipe {
+  0% {
+    transform: translateX(0) skewX(-23deg);
+    opacity: 0;
+  }
+  14% {
+    opacity: 1;
+  }
+  84% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(220vw) skewX(-23deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-wipe.is-active::before {
+    animation-duration: .01ms;
+  }
+}
+
 .contact-front {
   z-index: 5;
 }
