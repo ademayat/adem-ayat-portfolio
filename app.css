@@ -112,10 +112,10 @@
 
 .contact-front .links {
   left: auto;
-  right: 6vw;
-  top: 32vh;
-  bottom: auto;
-  width: min(42vw, 620px);
+  right: 4.5vw;
+  top: auto;
+  bottom: 15vh;
+  width: min(30vw, 475px);
   z-index: 1;
 }
 

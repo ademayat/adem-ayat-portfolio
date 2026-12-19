@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./app.css?v=18">
+<link rel="stylesheet" href="./app.css?v=19">
 </head>
 <body>
 <div id="root"></div>
@@ -17,7 +17,7 @@
 <div class="profile-photo" aria-hidden="true">
   <img src="./profile-cutout.png?v=18" alt="">
 </div>
-<script src="./app.js?v=18"></script>
+<script src="./app.js?v=19"></script>
 <script>
 (() => {
   const photo = document.querySelector(".profile-photo");
@@ -33,7 +33,7 @@
     about: {left:"3vw",top:"14vh",width:"min(35vw, 540px)",height:"78vh",z:"2"},
     work: {left:"calc(97vw - min(34vw, 520px))",top:"14vh",width:"min(34vw, 520px)",height:"75vh",z:"2"},
     journey: {left:"1vw",top:"18vh",width:"min(38vw, 590px)",height:"80vh",z:"2"},
-    skills: {left:"calc(97vw - min(33vw, 510px))",top:"12vh",width:"min(33vw, 510px)",height:"78vh",z:"2"},
+    skills: {left:"max(33.5vw, calc(50vw - 255px))",top:"12vh",width:"min(33vw, 510px)",height:"78vh",z:"2"},
     awards: {left:"calc(97vw - min(34vw, 520px))",top:"13vh",width:"min(34vw, 520px)",height:"78vh",z:"2"},
     contact: {left:"30vw",top:"16vh",width:"min(31vw, 520px)",height:"75vh",z:"4"}
   };
@@ -42,7 +42,7 @@
     about: {left:"2vw",top:"22vh",width:"47vw",height:"54vh",z:"2"},
     work: {left:"51vw",top:"27vh",width:"47vw",height:"54vh",z:"2"},
     journey: {left:"0",top:"12vh",width:"48vw",height:"62vh",z:"2"},
-    skills: {left:"52vw",top:"26vh",width:"46vw",height:"54vh",z:"2"},
+    skills: {left:"27vw",top:"26vh",width:"46vw",height:"54vh",z:"2"},
     awards: {left:"52vw",top:"35vh",width:"46vw",height:"54vh",z:"2"},
     contact: {left:"24vw",top:"7vh",width:"42vw",height:"62vh",z:"4"}
   };
